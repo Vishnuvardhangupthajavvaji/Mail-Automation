@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bulk Mail Sender</title>
+</head>
+<body>
+
+<h2>Send Email to All Users</h2>
+
+<form method="POST" enctype="multipart/form-data">
+
+    <label>Subject:</label><br>
+    <input type="text" name="subject" required><br><br>
+
+    <label>Email Body:</label><br>
+    <textarea name="body" rows="8" cols="60" required>
+
+    </textarea><br><br>
+
+    <h3>Upload Attachments:</h3>
+    <input type="file" name="attachments" multiple><br><br>
+
+    <button type="submit">Send Email</button>
+
+</form>
+
+<hr>
+
+<h4>Dynamic Placeholders Supported:</h4>
+{% raw %}
+<ul>
+    <li>{{name}}</li>
+    <li>{{email}}</li>
+</ul>
+{% endraw %}
+
+</body>
+</html>
